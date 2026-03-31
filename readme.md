@@ -8,5 +8,6 @@
 
 1. Make prediction model to predict BTC price
 2. Launch a realtime prediction for BTC price
-3. Automate trading for BTC
-4. Expand to another crypto/stock
+3. Make the model can re-evaluate or learning with realtime data
+4. Automate trading for BTC
+5. Expand to another crypto/stock
